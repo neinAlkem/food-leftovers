@@ -1,0 +1,51 @@
+Food_Name
+Bubur
+Nasi
+Tim
+Telur orak arik
+Kroket Daging
+Opor Ayam
+Opor Telur
+Ikan Acar Kuning
+Bali Putih Telur
+Bali Telur
+Ayam Bumbu Srundeng
+Rendang ayam
+Ayam bumbu laos
+Ayam bumbu bistik
+ikan bb asam manis
+Telur Mata Sapi
+Ayam suwir
+Oseng Bakso
+Oseng Sosis
+Sambel Goreng Rempela Ati
+bola bola daging
+tumis bakso
+Dadar jagung goreng
+Bali Tahu
+Perkedel Kentang
+Tahu goreng
+Tahu bumbu kecap
+Tempe bb Kuning
+Tempe goreng
+Tempe bumbu bacem
+Tahu bulat
+Orek tempe
+dadar jagung kukus
+Oseng Tahu
+Bening kangkung labu siam
+Bobor Bayam
+Soto Soun Kentang
+Sayur Asam Labu Siam kacang Panjang
+Lodeh labu siam + wortel
+Sop wortel gambas soun
+Sop buncis soun
+Asam asam buncis
+Bening Bayam Labu Siam
+Sop kembang tahu Wortel
+Kare Wortel Labu Siam
+Sayur Labu Siam kacang Panjang
+Urap urap
+sop wortel labu Siam
+sayur buncis soun
+Sayur buncis soun kacang merah
